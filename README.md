@@ -1,93 +1,101 @@
-# 👾 Hey, I’m Salim Akrout
+<div align="center">
 
-### 🌐 Full-Stack Web Developer | 🛡️ Advanced Penetration Tester
+# 👾 Salim Akrout
 
-<img align="right" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHdrMTlndjZmYmU4cGx2cHJ0NG4xZjF0emtuZTg1MjdnZnJubjY3eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0IyeheChYxx2byDu/giphy.gif" width="280" alt="Hacker animation">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=E02C6D&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;Advanced+Penetration+Tester;Building+secure+%26+scalable+systems;Break+it+responsibly.+Share+the+knowledge." alt="Typing SVG" />
+
+<br>
+
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHdrMTlndjZmYmU4cGx2cHJ0NG4xZjF0emtuZTg1MjdnZnJubjY3eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l0IyeheChYxx2byDu/giphy.gif" width="280" alt="hacker animation"/>
+
+<br><br>
+
+[![GitHub followers](https://img.shields.io/github/followers/salim-ak09?style=for-the-badge&logo=github&logoColor=white&color=E02C6D)](https://github.com/salim-ak09)
+[![Profile views](https://komarev.com/ghpvc/?username=salim-ak09&style=for-the-badge&color=E02C6D)](https://github.com/salim-ak09)
+
+</div>
 
 ---
 
 ## 🕶️ About Me
-- 🧠 9+ years of experience in web development and penetration testing.  
-- 🕵️‍♂️ Offensive security expert: exploit dev, vulnerability research, red teaming.  
-- 💻 Full-stack engineer building robust, secure web systems from front to back.  
-- 🚀 **Mission:** Design, defend, and dominate the web — through code & security.  
-- ⚙️ Constantly learning new exploits, frameworks, and ways to break limits.
+
+- 🧠 **9+ years** experience in full-stack development & offensive security  
+- 🕵️‍♂️ Exploit development • Vulnerability research • Red teaming  
+- 💻 Building production-grade, secure web systems from frontend to infrastructure  
+- 🚀 Mission: **Design. Defend. Dominate.**  
+- ⚙️ Constantly learning new attack surfaces, frameworks & automation techniques
 
 ---
 
-## 🧰 Tech Arsenal
+## 🧰 Tech Stack
 
-### 💻 Development
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/-Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Node.js](https://img.shields.io/badge/-Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/-CI/CD-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Three.js](https://img.shields.io/badge/-Three.js-black?style=for-the-badge&logo=three.js&logoColor=white)
+### Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,vue,nodejs,express,php,laravel,html,css,tailwind,mongodb,mysql,postgres,redis,docker,git,bash,linux&theme=dark" />
+</p>
 
-### 🛡️ Offensive Security
-![Kali Linux](https://img.shields.io/badge/-Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/-Burp_Suite-F37F20?style=for-the-badge&logo=burp-suite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Metasploit](https://img.shields.io/badge/-Metasploit-3B5998?style=for-the-badge&logo=metasploit&logoColor=white)
-![TryHackMe](https://img.shields.io/badge/-TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)
-![HackTheBox](https://img.shields.io/badge/-HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+### Offensive Security
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-F37F20?style=for-the-badge&logo=burp-suite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-3B5998?style=for-the-badge&logo=metasploit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red"/>
+  <img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
+</p>
 
 ---
 
 ## ⚡ Featured Projects
 
-| Project | Description | Tech | Visibility | Status |
-|----------|-------------|------|-------------|--------|
-| 🧾 **E-Store Management System** | A dynamic, secure, and scalable platform integrating analytics, PHPMailer, Telegram OTP, and CAPTCHA-secured authentication. | PHP, MySQL, JS, HTML, CSS | 🔒 Private | ✅ Production |
-| 📱 **ADB Control Panel** | Electron-based GUI for seamless ADB automation — full Android control from web. | Node.js, Electron, ADB | 🔒 Private | ✅ Production |
-| 🔮 **Mega Trader** | AI-powered Telegram trading bot for analytics and smart automation. | Node.js, MySQL, AI/ML | 🔒 Private | ✅ Production |
-| 🛡️ **Web Protection Tool** | Defensive web framework for attack detection and response simulation. | PHP, JS | 🔒 Private | 🔬 Testing... |
+| Project | Description | Stack | Status |
+|---------|-------------|-------|--------|
+| 📊 **Fatdog Monitoring Platform** | Shared Node.js + PostgreSQL uptime monitoring platform supporting **Hosted SaaS** and **Self-hosted enterprise**. Includes accounts/orgs, HTTP/DNS/TCP monitors, remote probes, incident reporting, alert routing, RBAC, status pages, team invites, audit logs + optional Cloudflare protection. | Node.js, PostgreSQL | ✅ Production |
+| 🍔 **Delevery Platform** | Full-stack multi-role food & delivery platform with high-contrast black/yellow design system + full Light/Dark mode. Built with modern architecture (App Router, Server + Client Components). | Next.js 16, TypeScript, Tailwind v4, Prisma, PostgreSQL, Redis, Auth.js, Zustand | ✅ Production |
+| 🛡️ **CVEhunter** | Automated CVE scanner + exploitation engine. Scan any website, exploit findings, generate final report. Supports custom exploit files **or** local AI models via Ollama. | Private | 🔬 Private |
+| 🧾 **E-Store Management System** | Secure & scalable e-commerce platform with analytics, PHPMailer, Telegram OTP + CAPTCHA authentication. | PHP, MySQL, JS | ✅ Production |
+| 🛡️ **Web Protection Tool** | Defensive web framework focused on attack detection and response simulation. | PHP, JS | 🔬 Testing |
 
 ---
 
-## 📊 GitHub Power Stats
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=salim-ak09&show_icons=true&theme=radical&count_private=true&&hide_border=true" height="160px" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salim-ak09&layout=compact&theme=radical&count_private=true&hide_border=true" height="160px" alt="Top Languages"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=salim-ak09&theme=radical&hide_border=true" height="160px" alt="GitHub Streak"/>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=salim-ak09&show_icons=true&theme=radical&count_private=true&hide_border=true&bg_color=0D1117" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salim-ak09&layout=compact&theme=radical&count_private=true&hide_border=true&bg_color=0D1117" height="165"/>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=salim-ak09&theme=radical&no-frame=true&column=4&margin-w=15&margin-h=15" alt="Trophies"/>
-</p>
+<br>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=salim-ak09&bg_color=141321&color=E02C6D&line=E02C6D&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph"/>
-</p>
+<img src="https://streak-stats.demolab.com?user=salim-ak09&theme=radical&hide_border=true&background=0D1117" height="165"/>
 
----
+<br>
 
-## 🛰️ Connect with Me
+<img src="https://github-profile-trophy.vercel.app/?username=salim-ak09&theme=radical&no-frame=true&column=6&margin-w=12&margin-h=12"/>
 
-<p align="center">
-  <a href="https://x.com/salimak09"><img src="https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://tryhackme.com/p/salim0.9"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red"/></a>
-  <a href="https://ctf.hackthebox.com/user/profile/886778"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
-  <a href="https://t.me/Devone09"><img src="https://img.shields.io/badge/Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white"/></a>
-</p>
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=salim-ak09&bg_color=0D1117&color=E02C6D&line=E02C6D&point=FFFFFF&area=true&hide_border=true"/>
+
+</div>
 
 ---
 
-<p align="center">
-  ⚡ <em>“Build it secure. Break it responsibly. Share the knowledge.”</em> ⚡
-</p>
+## 🛰️ Connect
+
+<div align="center">
+
+[![X](https://img.shields.io/badge/X-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/salimak09)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/salim0.9)
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://ctf.hackthebox.com/user/profile/886778)
+[![Telegram](https://img.shields.io/badge/Telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Devone09)
+
+</div>
+
+---
+
+<div align="center">
+
+⚡ *“Build it secure. Break it responsibly. Share the knowledge.”* ⚡
+
+</div>
